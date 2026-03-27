@@ -1,0 +1,82 @@
+# Quick Setup Instructions
+
+## 📍 Program Files Location
+```
+C:\Users\Vinay Kumar\Desktop\FSD lab 6\react-express-lab\NotificationFiles
+```
+
+---
+
+## 📁 Files Included
+
+```
+NotificationFiles/
+├── components/
+│   ├── NotificationProvider.jsx
+│   └── NotificationDemo.jsx
+├── services/
+│   └── NotificationService.js
+├── styles/
+│   └── NotificationDemo.css
+└── examples/
+    └── ExampleUsage.jsx
+```
+
+---
+
+## 🚀 How to Use
+
+### Copy to Your React Project
+
+Copy each folder to your `src/` directory:
+
+```
+Your-React-App/src/
+├── components/
+│   ├── NotificationProvider.jsx     ← Copy from components/
+│   └── NotificationDemo.jsx         ← Copy from components/
+├── notifications/
+│   └── NotificationService.js       ← Copy from services/
+├── styles/
+│   └── NotificationDemo.css         ← Copy from styles/
+└── examples/
+    └── ExampleUsage.jsx             ← Copy from examples/
+```
+
+### Update App.jsx
+
+```jsx
+import { NotificationProvider } from './components/NotificationProvider';
+import NotificationDemo from './components/NotificationDemo';
+
+function App() {
+  return (
+    <NotificationProvider>
+      {/* Your app */}
+      <NotificationDemo />
+    </NotificationProvider>
+  );
+}
+
+export default App;
+```
+
+### Use in Components
+
+```jsx
+import { useNotification } from './components/NotificationProvider';
+
+function MyComponent() {
+  const { success, error } = useNotification();
+  
+  return (
+    <button onClick={() => success('Success!')}>
+      Click Me
+    </button>
+  );
+}
+```
+
+---
+
+## ✅ All Files Ready to Copy!
